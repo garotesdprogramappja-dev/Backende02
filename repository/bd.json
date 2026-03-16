@@ -1,0 +1,17 @@
+[
+    {
+        "id": 1,
+        "funcao": "Gerente",
+        "cpf": "11111111111"
+    },
+    {
+        "id": 2,
+        "funcao": "Jovem Aprendiz",
+        "cpf": "14156423478"
+    },
+    {
+        "id": 3,
+        "funcao": "Caixa",
+        "cpf": "98756709834"
+    }
+]
